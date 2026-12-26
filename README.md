@@ -13,7 +13,7 @@ the rules in nano and import the ones you want.
 
 | Branch | Content | Intended deployment |
 |---|---|---|
-| `main` | **OCSF 1.9** rules | nano v2 (OCSF on ClickHouse) |
+| `main` | **OCSF 1.9** rules | nano v2 (OCSF) |
 | `legacy/clickhouse` | Frozen: the UDM rule sets plus the older OCSF rule sets | Older installs still on the legacy UDM schema |
 | `ocsf-1.9` | Frozen copy of the OCSF 1.9 rules | Kept for installs that still pin it; it receives no new rules, use `main` |
 
